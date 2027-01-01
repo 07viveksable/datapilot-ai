@@ -1,0 +1,12 @@
+Order ID,Order Date,Customer Name,Region,Product,Units Sold,Unit Revenue ($),Notes
+1001,2026-01-05, Acme Corp ,North,Laptop Pro,2,$1250.00,
+1001,2026-01-05, Acme Corp ,North,Laptop Pro,2,$1250.00,
+1002,2026-01-12,Beta Retail,South,Wireless Mouse,10,$25.50,
+1003,2026-01-19,Gamma Solutions,East,4K Monitor,3,$420.00,
+1004,2026-02-03,Acme Corp,North,USB-C Dock,5,$140.00,
+1005,2026-02-14,Delta Logistics,West,Laptop Pro,1,$1250.00,
+1006,2026-02-21,Beta Retail,South,Mechanical Keyboard,4,$110.00,
+1007,2026-03-04,Epsilon Health,East,4K Monitor,2,$420.00,
+1008,2026-03-11,Acme Corp,North,Wireless Mouse,12,$25.50,
+1009,2026-03-18,Gamma Solutions,East,Laptop Pro,3,$1250.00,
+1010,2026-03-25,Delta Logistics,West,USB-C Dock,,$140.00,
